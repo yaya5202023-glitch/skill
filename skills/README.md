@@ -16,5 +16,6 @@
 | [classroom-story-deck](classroom-story-deck/SKILL.md) | 课堂演示、问题链与逐页讲解 |
 | [creative-direction-review](creative-direction-review/SKILL.md) | 创意审稿、锁定版本与局部优化 |
 | [layered-cinematic-lighting](layered-cinematic-lighting/SKILL.md) | 叠层式电影光影：冷后景、锐中景、暖前景光束 |
+| [realistic-cos-conversion](realistic-cos-conversion/SKILL.md) | 现实 cos 转化：三视图直转、单变量修复、服装逻辑验收 |
 
 这些规范来自实际迭代经验，具体项目以用户批准的版本为准。技能不授权额外发布、删除或覆盖项目。
